@@ -1,0 +1,20 @@
+{
+  "name": "serialx",
+  "package": "serialx",
+  "version": "1.0.0",
+  "title": "مكتبة serialx — مكتبة serialx للغة APL للغة APL",
+  "description": "مكتبة serialx للغة APL. كلمات عربية للغة APL تلف حزمة serialx.",
+  "entry": "serialx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "serialx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "serialx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-serialx"
+}
